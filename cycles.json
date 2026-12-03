@@ -1,92 +1,6 @@
 [
   {
     "cycleId": 82971,
-    "time": "2026-10-16T20:07:36.881Z",
-    "top4": [
-      {
-        "module": "Breaker",
-        "pnl": 234.83999999999997,
-        "wins": 2,
-        "loss": 0,
-        "total": 2,
-        "grossProfit": 234.83999999999997,
-        "grossLoss": 0,
-        "maxDD": 0,
-        "winRate": 100,
-        "profitFactor": "234.84",
-        "score": 55149.83
-      },
-      {
-        "module": "CHoCH",
-        "pnl": 204.95,
-        "wins": 2,
-        "loss": 0,
-        "total": 2,
-        "grossProfit": 204.95,
-        "grossLoss": 0,
-        "maxDD": 0,
-        "winRate": 100,
-        "profitFactor": "204.95",
-        "score": 42004.5
-      },
-      {
-        "module": "Premium-Discount",
-        "pnl": 182.74,
-        "wins": 2,
-        "loss": 0,
-        "total": 2,
-        "grossProfit": 182.74,
-        "grossLoss": 0,
-        "maxDD": 0,
-        "winRate": 100,
-        "profitFactor": "182.74",
-        "score": 33393.91
-      },
-      {
-        "module": "VWAP",
-        "pnl": 141.15,
-        "wins": 2,
-        "loss": 0,
-        "total": 2,
-        "grossProfit": 141.15,
-        "grossLoss": 0,
-        "maxDD": 0,
-        "winRate": 100,
-        "profitFactor": "141.15",
-        "score": 19923.32
-      }
-    ],
-    "allocations": [
-      {
-        "module": "Breaker",
-        "weight": 0.3601763292901897,
-        "score": 55149.83,
-        "amountPct": 36
-      },
-      {
-        "module": "CHoCH",
-        "weight": 0.27432589771663435,
-        "score": 42004.5,
-        "amountPct": 27
-      },
-      {
-        "module": "Premium-Discount",
-        "weight": 0.21809126019875238,
-        "score": 33393.91,
-        "amountPct": 22
-      },
-      {
-        "module": "VWAP",
-        "weight": 0.1474065127944235,
-        "score": 19923.32,
-        "amountPct": 15
-      }
-    ],
-    "isReal": true,
-    "total_pnl": 23767.66999999999
-  },
-  {
-    "cycleId": 82971,
     "time": "2026-10-16T22:48:38.131Z",
     "top4": [
       {
@@ -17198,5 +17112,91 @@
     ],
     "isReal": true,
     "total_pnl": 107868.3899999998
+  },
+  {
+    "cycleId": 83163,
+    "time": "2026-12-03T19:54:25.832Z",
+    "top4": [
+      {
+        "module": "Session",
+        "pnl": 105.01,
+        "wins": 1,
+        "loss": 0,
+        "total": 1,
+        "grossProfit": 105.01,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "105.01",
+        "score": 11027.1
+      },
+      {
+        "module": "CHoCH",
+        "pnl": 102.04,
+        "wins": 1,
+        "loss": 0,
+        "total": 1,
+        "grossProfit": 102.04,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "102.04",
+        "score": 10412.16
+      },
+      {
+        "module": "Liquidity",
+        "pnl": 78.74,
+        "wins": 1,
+        "loss": 0,
+        "total": 1,
+        "grossProfit": 78.74,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "78.74",
+        "score": 6199.99
+      },
+      {
+        "module": "Orderflow",
+        "pnl": 75.86,
+        "wins": 1,
+        "loss": 0,
+        "total": 1,
+        "grossProfit": 75.86,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "75.86",
+        "score": 5754.74
+      }
+    ],
+    "allocations": [
+      {
+        "module": "Session",
+        "weight": 0.3302121130179413,
+        "score": 11027.1,
+        "amountPct": 33
+      },
+      {
+        "module": "CHoCH",
+        "weight": 0.3117974222307667,
+        "score": 10412.16,
+        "amountPct": 31
+      },
+      {
+        "module": "Liquidity",
+        "weight": 0.18566185112949965,
+        "score": 6199.99,
+        "amountPct": 19
+      },
+      {
+        "module": "Orderflow",
+        "weight": 0.17232861362179241,
+        "score": 5754.74,
+        "amountPct": 17
+      }
+    ],
+    "isReal": true,
+    "total_pnl": 108156.89999999978
   }
 ]

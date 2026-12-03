@@ -1,6 +1,6 @@
 {
   "dependencies": {
     "@solana/web3.js": "^1.99.0",
-    "axios": "^1.21.1"
+    "axios": "^1.22.0"
   }
 }
