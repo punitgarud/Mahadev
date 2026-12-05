@@ -1,92 +1,92 @@
 {
-  "cycleId": 83168,
-  "createdAt": "2026-12-04T18:59:39.843Z",
-  "validFrom": "2026-12-04T18:59:39.843Z",
-  "validTill": "2026-12-05T00:59:39.843Z",
+  "cycleId": 83169,
+  "createdAt": "2026-12-05T01:41:21.838Z",
+  "validFrom": "2026-12-05T01:41:21.838Z",
+  "validTill": "2026-12-05T07:41:21.838Z",
   "top4": [
     {
-      "module": "EQH-EQL",
-      "pnl": 149.94,
+      "module": "Liquidity",
+      "pnl": 145.94,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 149.94,
+      "grossProfit": 145.94,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "149.94",
-      "score": 22482
+      "profitFactor": "145.94",
+      "score": 21298.48
     },
     {
-      "module": "FVG",
-      "pnl": 106.45,
+      "module": "Session",
+      "pnl": 122.2,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 106.45,
+      "grossProfit": 122.2,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "106.45",
-      "score": 11331.6
+      "profitFactor": "122.20",
+      "score": 14932.84
     },
     {
-      "module": "Orderflow",
-      "pnl": 92.76,
+      "module": "CHoCH",
+      "pnl": 116.49,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 92.76,
+      "grossProfit": 116.49,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "92.76",
-      "score": 8604.42
+      "profitFactor": "116.49",
+      "score": 13569.92
     },
     {
-      "module": "Breaker",
-      "pnl": 92.39,
+      "module": "VWAP",
+      "pnl": 110.83,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 92.39,
+      "grossProfit": 110.83,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "92.39",
-      "score": 8535.91
+      "profitFactor": "110.83",
+      "score": 12283.29
     }
   ],
   "top4Names": [
-    "EQH-EQL",
-    "FVG",
-    "Orderflow",
-    "Breaker"
+    "Liquidity",
+    "Session",
+    "CHoCH",
+    "VWAP"
   ],
   "allocations": [
     {
-      "module": "EQH-EQL",
-      "weight": 0.4171977681354348,
-      "score": 22482,
-      "amountPct": 42
+      "module": "Liquidity",
+      "weight": 0.34305615263576933,
+      "score": 21298.48,
+      "amountPct": 34
     },
     {
-      "module": "FVG",
-      "weight": 0.23195061840193157,
-      "score": 11331.6,
-      "amountPct": 23
+      "module": "Session",
+      "weight": 0.24052433029613013,
+      "score": 14932.84,
+      "amountPct": 24
     },
     {
-      "module": "Orderflow",
-      "weight": 0.1761269847144223,
-      "score": 8604.42,
-      "amountPct": 18
+      "module": "CHoCH",
+      "weight": 0.21857167961165205,
+      "score": 13569.92,
+      "amountPct": 22
     },
     {
-      "module": "Breaker",
-      "weight": 0.17472462874821132,
-      "score": 8535.91,
-      "amountPct": 17
+      "module": "VWAP",
+      "weight": 0.19784783745644852,
+      "score": 12283.29,
+      "amountPct": 20
     }
   ],
   "fundsPercent": 25
