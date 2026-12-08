@@ -1,92 +1,92 @@
 {
-  "cycleId": 83181,
-  "createdAt": "2026-12-08T04:39:03.310Z",
-  "validFrom": "2026-12-08T04:39:03.310Z",
-  "validTill": "2026-12-08T10:39:03.310Z",
+  "cycleId": 83183,
+  "createdAt": "2026-12-08T15:56:58.780Z",
+  "validFrom": "2026-12-08T15:56:58.780Z",
+  "validTill": "2026-12-08T21:56:58.780Z",
   "top4": [
     {
-      "module": "FVG",
-      "pnl": 157.26,
+      "module": "SMC",
+      "pnl": 141.95,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 157.26,
+      "grossProfit": 141.95,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "157.26",
-      "score": 24730.71
+      "profitFactor": "141.95",
+      "score": 20149.8
     },
     {
-      "module": "Session",
-      "pnl": 148.31,
+      "module": "EQH-EQL",
+      "pnl": 115.61,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 148.31,
+      "grossProfit": 115.61,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "148.31",
-      "score": 21995.86
+      "profitFactor": "115.61",
+      "score": 13365.67
     },
     {
       "module": "Orderflow",
-      "pnl": 146.65,
+      "pnl": 97.06,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 146.65,
+      "grossProfit": 97.06,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "146.65",
-      "score": 21506.22
+      "profitFactor": "97.06",
+      "score": 9420.64
     },
     {
-      "module": "SMC",
-      "pnl": 139.63,
+      "module": "Premium-Discount",
+      "pnl": 93.97,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 139.63,
+      "grossProfit": 93.97,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "139.63",
-      "score": 19496.54
+      "profitFactor": "93.97",
+      "score": 8830.36
     }
   ],
   "top4Names": [
-    "FVG",
-    "Session",
+    "SMC",
+    "EQH-EQL",
     "Orderflow",
-    "SMC"
+    "Premium-Discount"
   ],
   "allocations": [
     {
-      "module": "FVG",
-      "weight": 0.2818978555974382,
-      "score": 24730.71,
-      "amountPct": 28
+      "module": "SMC",
+      "weight": 0.38924423473340947,
+      "score": 20149.8,
+      "amountPct": 39
     },
     {
-      "module": "Session",
-      "weight": 0.2507241306869664,
-      "score": 21995.86,
-      "amountPct": 25
+      "module": "EQH-EQL",
+      "weight": 0.25819164412794615,
+      "score": 13365.67,
+      "amountPct": 26
     },
     {
       "module": "Orderflow",
-      "weight": 0.24514287297076132,
-      "score": 21506.22,
-      "amountPct": 25
+      "weight": 0.18198343445091,
+      "score": 9420.64,
+      "amountPct": 18
     },
     {
-      "module": "SMC",
-      "weight": 0.22223514074483414,
-      "score": 19496.54,
-      "amountPct": 22
+      "module": "Premium-Discount",
+      "weight": 0.17058068668773438,
+      "score": 8830.36,
+      "amountPct": 17
     }
   ],
   "fundsPercent": 25
