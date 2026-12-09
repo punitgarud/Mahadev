@@ -1,92 +1,6 @@
 [
   {
     "cycleId": 82979,
-    "time": "2026-10-18T19:01:20.436Z",
-    "top4": [
-      {
-        "module": "VWAP",
-        "pnl": 193.42999999999998,
-        "wins": 3,
-        "loss": 0,
-        "total": 3,
-        "grossProfit": 193.42999999999998,
-        "grossLoss": 0,
-        "maxDD": 0,
-        "winRate": 100,
-        "profitFactor": "193.43",
-        "score": 37415.16
-      },
-      {
-        "module": "BOS",
-        "pnl": 144.18,
-        "wins": 3,
-        "loss": 0,
-        "total": 3,
-        "grossProfit": 144.18,
-        "grossLoss": 0,
-        "maxDD": 0,
-        "winRate": 100,
-        "profitFactor": "144.18",
-        "score": 20787.87
-      },
-      {
-        "module": "Breaker",
-        "pnl": 156.29999999999998,
-        "wins": 2,
-        "loss": 0,
-        "total": 3,
-        "grossProfit": 173.73,
-        "grossLoss": 17.43,
-        "maxDD": 0,
-        "winRate": 67,
-        "profitFactor": "9.97",
-        "score": 1038.59
-      },
-      {
-        "module": "Session",
-        "pnl": 176.12,
-        "wins": 2,
-        "loss": 0,
-        "total": 3,
-        "grossProfit": 208.94,
-        "grossLoss": 32.82,
-        "maxDD": 0,
-        "winRate": 67,
-        "profitFactor": "6.37",
-        "score": 747.48
-      }
-    ],
-    "allocations": [
-      {
-        "module": "VWAP",
-        "weight": 0.38221644262589627,
-        "score": 37415.16,
-        "amountPct": 38
-      },
-      {
-        "module": "BOS",
-        "weight": 0.3311212254046815,
-        "score": 20787.87,
-        "amountPct": 33
-      },
-      {
-        "module": "Breaker",
-        "weight": 0.1433311659847111,
-        "score": 1038.59,
-        "amountPct": 14
-      },
-      {
-        "module": "Session",
-        "weight": 0.1433311659847111,
-        "score": 747.48,
-        "amountPct": 14
-      }
-    ],
-    "isReal": true,
-    "total_pnl": 30311.459999999985
-  },
-  {
-    "cycleId": 82979,
     "time": "2026-10-18T21:25:30.936Z",
     "top4": [
       {
@@ -17198,5 +17112,91 @@
     ],
     "isReal": true,
     "total_pnl": 114355.84999999973
+  },
+  {
+    "cycleId": 83186,
+    "time": "2026-12-09T13:42:04.298Z",
+    "top4": [
+      {
+        "module": "SMC",
+        "pnl": 157.83,
+        "wins": 1,
+        "loss": 0,
+        "total": 1,
+        "grossProfit": 157.83,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "157.83",
+        "score": 24910.31
+      },
+      {
+        "module": "OrderBlock",
+        "pnl": 121.25,
+        "wins": 1,
+        "loss": 0,
+        "total": 1,
+        "grossProfit": 121.25,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "121.25",
+        "score": 14701.56
+      },
+      {
+        "module": "EQH-EQL",
+        "pnl": 98.95,
+        "wins": 1,
+        "loss": 0,
+        "total": 1,
+        "grossProfit": 98.95,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "98.95",
+        "score": 9791.1
+      },
+      {
+        "module": "Session",
+        "pnl": 91.15,
+        "wins": 1,
+        "loss": 0,
+        "total": 1,
+        "grossProfit": 91.15,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "91.15",
+        "score": 8308.32
+      }
+    ],
+    "allocations": [
+      {
+        "module": "SMC",
+        "weight": 0.41050911497385045,
+        "score": 24910.31,
+        "amountPct": 41
+      },
+      {
+        "module": "OrderBlock",
+        "weight": 0.2614360372266397,
+        "score": 14701.56,
+        "amountPct": 26
+      },
+      {
+        "module": "EQH-EQL",
+        "weight": 0.17411392968431597,
+        "score": 9791.1,
+        "amountPct": 17
+      },
+      {
+        "module": "Session",
+        "weight": 0.1539409181151939,
+        "score": 8308.32,
+        "amountPct": 15
+      }
+    ],
+    "isReal": true,
+    "total_pnl": 114691.84999999973
   }
 ]
