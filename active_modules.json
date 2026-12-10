@@ -1,92 +1,92 @@
 {
-  "cycleId": 83189,
-  "createdAt": "2026-12-10T04:38:47.843Z",
-  "validFrom": "2026-12-10T04:38:47.843Z",
-  "validTill": "2026-12-10T10:38:47.843Z",
+  "cycleId": 83192,
+  "createdAt": "2026-12-10T20:14:43.475Z",
+  "validFrom": "2026-12-10T20:14:43.475Z",
+  "validTill": "2026-12-11T02:14:43.475Z",
   "top4": [
     {
       "module": "Breaker",
-      "pnl": 128.92,
+      "pnl": 126.7,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 128.92,
+      "grossProfit": 126.7,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "128.92",
-      "score": 16620.37
+      "profitFactor": "126.70",
+      "score": 16052.89
     },
     {
-      "module": "OrderBlock",
-      "pnl": 94.02,
+      "module": "EQH-EQL",
+      "pnl": 105.17,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 94.02,
+      "grossProfit": 105.17,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "94.02",
-      "score": 8839.76
+      "profitFactor": "105.17",
+      "score": 11060.73
+    },
+    {
+      "module": "Liquidity",
+      "pnl": 100.45,
+      "wins": 1,
+      "loss": 0,
+      "total": 1,
+      "grossProfit": 100.45,
+      "grossLoss": 0,
+      "maxDD": 0,
+      "winRate": 100,
+      "profitFactor": "100.45",
+      "score": 10090.2
     },
     {
       "module": "SMC",
-      "pnl": 69.02,
+      "pnl": 95.55,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 69.02,
+      "grossProfit": 95.55,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "69.02",
-      "score": 4763.76
-    },
-    {
-      "module": "Session",
-      "pnl": 59.44,
-      "wins": 1,
-      "loss": 0,
-      "total": 1,
-      "grossProfit": 59.44,
-      "grossLoss": 0,
-      "maxDD": 0,
-      "winRate": 100,
-      "profitFactor": "59.44",
-      "score": 3533.11
+      "profitFactor": "95.55",
+      "score": 9129.8
     }
   ],
   "top4Names": [
     "Breaker",
-    "OrderBlock",
-    "SMC",
-    "Session"
+    "EQH-EQL",
+    "Liquidity",
+    "SMC"
   ],
   "allocations": [
     {
       "module": "Breaker",
-      "weight": 0.41585898959213,
-      "score": 16620.37,
-      "amountPct": 42
+      "weight": 0.34646310821386284,
+      "score": 16052.89,
+      "amountPct": 35
     },
     {
-      "module": "OrderBlock",
-      "weight": 0.2722467682137725,
-      "score": 8839.76,
-      "amountPct": 27
+      "module": "EQH-EQL",
+      "weight": 0.23871931439848643,
+      "score": 11060.73,
+      "amountPct": 24
+    },
+    {
+      "module": "Liquidity",
+      "weight": 0.2177727533484325,
+      "score": 10090.2,
+      "amountPct": 22
     },
     {
       "module": "SMC",
-      "weight": 0.15594712109704875,
-      "score": 4763.76,
-      "amountPct": 16
-    },
-    {
-      "module": "Session",
-      "weight": 0.15594712109704875,
-      "score": 3533.11,
-      "amountPct": 16
+      "weight": 0.19704482403921814,
+      "score": 9129.8,
+      "amountPct": 20
     }
   ],
   "fundsPercent": 25
