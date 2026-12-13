@@ -1,92 +1,92 @@
 {
-  "cycleId": 83202,
-  "createdAt": "2026-12-13T07:46:46.703Z",
-  "validFrom": "2026-12-13T07:46:46.703Z",
-  "validTill": "2026-12-13T13:46:46.703Z",
+  "cycleId": 83204,
+  "createdAt": "2026-12-13T23:13:43.613Z",
+  "validFrom": "2026-12-13T23:13:43.613Z",
+  "validTill": "2026-12-14T05:13:43.613Z",
   "top4": [
     {
       "module": "Orderflow",
-      "pnl": 150.21,
+      "pnl": 96.36,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 150.21,
+      "grossProfit": 96.36,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "150.21",
-      "score": 22563.04
+      "profitFactor": "96.36",
+      "score": 9285.25
     },
     {
       "module": "BOS",
-      "pnl": 148.92,
+      "pnl": 54.71,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 148.92,
+      "grossProfit": 54.71,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "148.92",
-      "score": 22177.17
+      "profitFactor": "54.71",
+      "score": 2993.18
     },
     {
-      "module": "SMC",
-      "pnl": 99.94,
+      "module": "Premium-Discount",
+      "pnl": 33.62,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 99.94,
+      "grossProfit": 33.62,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "99.94",
-      "score": 9988
+      "profitFactor": "33.62",
+      "score": 1130.3
     },
     {
-      "module": "VWAP",
-      "pnl": 26.71,
+      "module": "Liquidity",
+      "pnl": 32.54,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 26.71,
+      "grossProfit": 32.54,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "26.71",
-      "score": 713.42
+      "profitFactor": "32.54",
+      "score": 1058.85
     }
   ],
   "top4Names": [
     "Orderflow",
     "BOS",
-    "SMC",
-    "VWAP"
+    "Premium-Discount",
+    "Liquidity"
   ],
   "allocations": [
     {
       "module": "Orderflow",
-      "weight": 0.35393424305453,
-      "score": 22563.04,
-      "amountPct": 35
+      "weight": 0.4410684177400136,
+      "score": 9285.25,
+      "amountPct": 44
     },
     {
       "module": "BOS",
-      "weight": 0.35393424305453,
-      "score": 22177.17,
-      "amountPct": 35
+      "weight": 0.22813026895497618,
+      "score": 2993.18,
+      "amountPct": 23
     },
     {
-      "module": "SMC",
-      "weight": 0.15940617274549132,
-      "score": 9988,
-      "amountPct": 16
+      "module": "Premium-Discount",
+      "weight": 0.16540065665250508,
+      "score": 1130.3,
+      "amountPct": 17
     },
     {
-      "module": "VWAP",
-      "weight": 0.13272534114544873,
-      "score": 713.42,
-      "amountPct": 13
+      "module": "Liquidity",
+      "weight": 0.16540065665250508,
+      "score": 1058.85,
+      "amountPct": 17
     }
   ],
   "fundsPercent": 25
