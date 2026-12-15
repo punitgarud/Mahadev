@@ -1,140 +1,140 @@
 {
-  "updated": "2026-12-14T10:48:41.684Z",
-  "cycleId": 83205,
+  "updated": "2026-12-15T08:02:42.728Z",
+  "cycleId": 83209,
   "isRealCycle": true,
   "top4": [
     {
       "module": "OrderBlock",
-      "pnl": 158.65,
+      "pnl": 150.25,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 158.65,
+      "grossProfit": 150.25,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "158.65",
-      "score": 25169.82
-    },
-    {
-      "module": "SMC",
-      "pnl": 124.63,
-      "wins": 1,
-      "loss": 0,
-      "total": 1,
-      "grossProfit": 124.63,
-      "grossLoss": 0,
-      "maxDD": 0,
-      "winRate": 100,
-      "profitFactor": "124.63",
-      "score": 15532.64
-    },
-    {
-      "module": "BOS",
-      "pnl": 121.34,
-      "wins": 1,
-      "loss": 0,
-      "total": 1,
-      "grossProfit": 121.34,
-      "grossLoss": 0,
-      "maxDD": 0,
-      "winRate": 100,
-      "profitFactor": "121.34",
-      "score": 14723.4
+      "profitFactor": "150.25",
+      "score": 22575.06
     },
     {
       "module": "FVG",
-      "pnl": 89.81,
+      "pnl": 131.48,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 89.81,
+      "grossProfit": 131.48,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "89.81",
-      "score": 8065.84
+      "profitFactor": "131.48",
+      "score": 17286.99
+    },
+    {
+      "module": "VWAP",
+      "pnl": 104.22,
+      "wins": 1,
+      "loss": 0,
+      "total": 1,
+      "grossProfit": 104.22,
+      "grossLoss": 0,
+      "maxDD": 0,
+      "winRate": 100,
+      "profitFactor": "104.22",
+      "score": 10861.81
+    },
+    {
+      "module": "Orderflow",
+      "pnl": 86.07,
+      "wins": 1,
+      "loss": 0,
+      "total": 1,
+      "grossProfit": 86.07,
+      "grossLoss": 0,
+      "maxDD": 0,
+      "winRate": 100,
+      "profitFactor": "86.07",
+      "score": 7408.04
     }
   ],
   "allocations": [
     {
       "module": "OrderBlock",
-      "weight": 0.3875283941252,
-      "score": 25169.82,
-      "amountPct": 39
-    },
-    {
-      "module": "SMC",
-      "weight": 0.2391490696288192,
-      "score": 15532.64,
-      "amountPct": 24
-    },
-    {
-      "module": "BOS",
-      "weight": 0.22668956544238178,
-      "score": 14723.4,
-      "amountPct": 23
+      "weight": 0.37977247189333696,
+      "score": 22575.06,
+      "amountPct": 38
     },
     {
       "module": "FVG",
-      "weight": 0.14663297080359905,
-      "score": 8065.84,
+      "weight": 0.29081308859845323,
+      "score": 17286.99,
+      "amountPct": 29
+    },
+    {
+      "module": "VWAP",
+      "weight": 0.18272449477147637,
+      "score": 10861.81,
+      "amountPct": 18
+    },
+    {
+      "module": "Orderflow",
+      "weight": 0.1466899447367334,
+      "score": 7408.04,
       "amountPct": 15
     }
   ],
   "all": [
     {
-      "module": "BOS",
-      "pnl": 176.05,
-      "wins": 2,
-      "loss": 0,
-      "total": 2,
-      "grossProfit": 176.05,
-      "grossLoss": 0,
-      "maxDD": 0,
-      "winRate": 100,
-      "profitFactor": "176.05",
-      "score": 30993.6
-    },
-    {
       "module": "OrderBlock",
-      "pnl": 172.51,
+      "pnl": 308.9,
       "wins": 2,
       "loss": 0,
       "total": 2,
-      "grossProfit": 172.51,
+      "grossProfit": 308.9,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "172.51",
-      "score": 29759.7
+      "profitFactor": "308.90",
+      "score": 95419.21
     },
     {
-      "module": "Orderflow",
-      "pnl": 123,
+      "module": "FVG",
+      "pnl": 221.29,
       "wins": 2,
       "loss": 0,
       "total": 2,
-      "grossProfit": 123,
+      "grossProfit": 221.29,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "123.00",
-      "score": 15129
+      "profitFactor": "221.29",
+      "score": 48969.26
     },
     {
       "module": "SMC",
-      "pnl": 82.66,
-      "wins": 1,
+      "pnl": 166.18,
+      "wins": 2,
       "loss": 0,
       "total": 2,
-      "grossProfit": 124.63,
-      "grossLoss": 41.97,
+      "grossProfit": 166.18,
+      "grossLoss": 0,
       "maxDD": 0,
-      "winRate": 50,
-      "profitFactor": "2.97",
-      "score": 122.73
+      "winRate": 100,
+      "profitFactor": "166.18",
+      "score": 27615.79
+    },
+    {
+      "module": "BOS",
+      "pnl": 165.79000000000002,
+      "wins": 2,
+      "loss": 0,
+      "total": 2,
+      "grossProfit": 165.79000000000002,
+      "grossLoss": 0,
+      "maxDD": 0,
+      "winRate": 100,
+      "profitFactor": "165.79",
+      "score": 27486.32
     }
   ],
-  "total_pnl": 116580.63999999972
+  "total_pnl": 117329.6699999997
 }
