@@ -1,91 +1,91 @@
 {
-  "cycleId": 83210,
-  "createdAt": "2026-12-15T08:02:42.728Z",
-  "validFrom": "2026-12-15T08:02:42.728Z",
-  "validTill": "2026-12-15T14:02:42.728Z",
+  "cycleId": 83213,
+  "createdAt": "2026-12-16T03:40:02.287Z",
+  "validFrom": "2026-12-16T03:40:02.287Z",
+  "validTill": "2026-12-16T09:40:02.287Z",
   "top4": [
     {
-      "module": "OrderBlock",
-      "pnl": 150.25,
+      "module": "Breaker",
+      "pnl": 114.13,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 150.25,
+      "grossProfit": 114.13,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "150.25",
-      "score": 22575.06
+      "profitFactor": "114.13",
+      "score": 13025.66
     },
     {
-      "module": "FVG",
-      "pnl": 131.48,
+      "module": "BOS",
+      "pnl": 108.41,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 131.48,
+      "grossProfit": 108.41,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "131.48",
-      "score": 17286.99
+      "profitFactor": "108.41",
+      "score": 11752.73
     },
     {
-      "module": "VWAP",
-      "pnl": 104.22,
+      "module": "Premium-Discount",
+      "pnl": 107.83,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 104.22,
+      "grossProfit": 107.83,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "104.22",
-      "score": 10861.81
+      "profitFactor": "107.83",
+      "score": 11627.31
     },
     {
-      "module": "Orderflow",
-      "pnl": 86.07,
+      "module": "EQH-EQL",
+      "pnl": 74.21,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 86.07,
+      "grossProfit": 74.21,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "86.07",
-      "score": 7408.04
+      "profitFactor": "74.21",
+      "score": 5507.12
     }
   ],
   "top4Names": [
-    "OrderBlock",
-    "FVG",
-    "VWAP",
-    "Orderflow"
+    "Breaker",
+    "BOS",
+    "Premium-Discount",
+    "EQH-EQL"
   ],
   "allocations": [
     {
-      "module": "OrderBlock",
-      "weight": 0.37977247189333696,
-      "score": 22575.06,
-      "amountPct": 38
+      "module": "Breaker",
+      "weight": 0.3051032961830431,
+      "score": 13025.66,
+      "amountPct": 31
     },
     {
-      "module": "FVG",
-      "weight": 0.29081308859845323,
-      "score": 17286.99,
-      "amountPct": 29
+      "module": "BOS",
+      "weight": 0.27528713801445276,
+      "score": 11752.73,
+      "amountPct": 28
     },
     {
-      "module": "VWAP",
-      "weight": 0.18272449477147637,
-      "score": 10861.81,
-      "amountPct": 18
+      "module": "Premium-Discount",
+      "weight": 0.2723493939456472,
+      "score": 11627.31,
+      "amountPct": 27
     },
     {
-      "module": "Orderflow",
-      "weight": 0.1466899447367334,
-      "score": 7408.04,
+      "module": "EQH-EQL",
+      "weight": 0.14726017185685686,
+      "score": 5507.12,
       "amountPct": 15
     }
   ],
