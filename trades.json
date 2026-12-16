@@ -30658,5 +30658,113 @@
     "pnl": -73.39,
     "win": false,
     "cycleId": 83214
+  },
+  {
+    "time": "2026-12-16T22:27:38.245Z",
+    "module": "SMC",
+    "strategy": "SMC",
+    "price": 67837.86922454793,
+    "pnl": 141.11,
+    "win": true,
+    "cycleId": 83215
+  },
+  {
+    "time": "2026-12-16T22:27:38.245Z",
+    "module": "VWAP",
+    "strategy": "VWAP",
+    "price": 67837.86922454793,
+    "pnl": 45.04,
+    "win": true,
+    "cycleId": 83215
+  },
+  {
+    "time": "2026-12-16T22:27:38.245Z",
+    "module": "Liquidity",
+    "strategy": "Liquidity",
+    "price": 67837.86922454793,
+    "pnl": -76.91,
+    "win": true,
+    "cycleId": 83215
+  },
+  {
+    "time": "2026-12-16T22:27:38.245Z",
+    "module": "FVG",
+    "strategy": "FVG",
+    "price": 67837.86922454793,
+    "pnl": 60.78,
+    "win": false,
+    "cycleId": 83215
+  },
+  {
+    "time": "2026-12-16T22:27:38.245Z",
+    "module": "Breaker",
+    "strategy": "Breaker",
+    "price": 67837.86922454793,
+    "pnl": -13.49,
+    "win": false,
+    "cycleId": 83215
+  },
+  {
+    "time": "2026-12-16T22:27:38.245Z",
+    "module": "Orderflow",
+    "strategy": "Orderflow",
+    "price": 67837.86922454793,
+    "pnl": 53.21,
+    "win": true,
+    "cycleId": 83215
+  },
+  {
+    "time": "2026-12-16T22:27:38.245Z",
+    "module": "OrderBlock",
+    "strategy": "OrderBlock",
+    "price": 67837.86922454793,
+    "pnl": 156.34,
+    "win": false,
+    "cycleId": 83215
+  },
+  {
+    "time": "2026-12-16T22:27:38.245Z",
+    "module": "BOS",
+    "strategy": "BOS",
+    "price": 67837.86922454793,
+    "pnl": 23.95,
+    "win": true,
+    "cycleId": 83215
+  },
+  {
+    "time": "2026-12-16T22:27:38.245Z",
+    "module": "CHoCH",
+    "strategy": "CHoCH",
+    "price": 67837.86922454793,
+    "pnl": 73.42,
+    "win": true,
+    "cycleId": 83215
+  },
+  {
+    "time": "2026-12-16T22:27:38.245Z",
+    "module": "EQH-EQL",
+    "strategy": "EQH-EQL",
+    "price": 67837.86922454793,
+    "pnl": -88.29,
+    "win": false,
+    "cycleId": 83215
+  },
+  {
+    "time": "2026-12-16T22:27:38.245Z",
+    "module": "Premium-Discount",
+    "strategy": "Premium-Discount",
+    "price": 67837.86922454793,
+    "pnl": 52.97,
+    "win": true,
+    "cycleId": 83215
+  },
+  {
+    "time": "2026-12-16T22:27:38.245Z",
+    "module": "Session",
+    "strategy": "Session",
+    "price": 67837.86922454793,
+    "pnl": -14.62,
+    "win": false,
+    "cycleId": 83215
   }
 ]

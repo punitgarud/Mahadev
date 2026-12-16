@@ -1,91 +1,91 @@
 {
-  "cycleId": 83215,
-  "createdAt": "2026-12-16T14:53:16.639Z",
-  "validFrom": "2026-12-16T14:53:16.639Z",
-  "validTill": "2026-12-16T20:53:16.639Z",
+  "cycleId": 83216,
+  "createdAt": "2026-12-16T22:27:38.245Z",
+  "validFrom": "2026-12-16T22:27:38.245Z",
+  "validTill": "2026-12-17T04:27:38.245Z",
   "top4": [
     {
       "module": "OrderBlock",
-      "pnl": 136.48,
+      "pnl": 156.34,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 136.48,
+      "grossProfit": 156.34,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "136.48",
-      "score": 18626.79
+      "profitFactor": "156.34",
+      "score": 24442.2
     },
     {
-      "module": "Orderflow",
-      "pnl": 128.36,
+      "module": "SMC",
+      "pnl": 141.11,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 128.36,
+      "grossProfit": 141.11,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "128.36",
-      "score": 16476.29
+      "profitFactor": "141.11",
+      "score": 19912.03
+    },
+    {
+      "module": "CHoCH",
+      "pnl": 73.42,
+      "wins": 1,
+      "loss": 0,
+      "total": 1,
+      "grossProfit": 73.42,
+      "grossLoss": 0,
+      "maxDD": 0,
+      "winRate": 100,
+      "profitFactor": "73.42",
+      "score": 5390.5
     },
     {
       "module": "FVG",
-      "pnl": 71.44,
+      "pnl": 60.78,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 71.44,
+      "grossProfit": 60.78,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "71.44",
-      "score": 5103.67
-    },
-    {
-      "module": "Premium-Discount",
-      "pnl": 43,
-      "wins": 1,
-      "loss": 0,
-      "total": 1,
-      "grossProfit": 43,
-      "grossLoss": 0,
-      "maxDD": 0,
-      "winRate": 100,
-      "profitFactor": "43.00",
-      "score": 1849
+      "profitFactor": "60.78",
+      "score": 3694.21
     }
   ],
   "top4Names": [
     "OrderBlock",
-    "Orderflow",
-    "FVG",
-    "Premium-Discount"
+    "SMC",
+    "CHoCH",
+    "FVG"
   ],
   "allocations": [
     {
       "module": "OrderBlock",
-      "weight": 0.36637666538931507,
-      "score": 18626.79,
+      "weight": 0.3729211709677901,
+      "score": 24442.2,
       "amountPct": 37
     },
     {
-      "module": "Orderflow",
-      "weight": 0.35884083556869856,
-      "score": 16476.29,
-      "amountPct": 36
+      "module": "SMC",
+      "weight": 0.3473879508063673,
+      "score": 19912.03,
+      "amountPct": 35
     },
     {
-      "module": "FVG",
-      "weight": 0.13739124952099313,
-      "score": 5103.67,
+      "module": "CHoCH",
+      "weight": 0.13984543911292127,
+      "score": 5390.5,
       "amountPct": 14
     },
     {
-      "module": "Premium-Discount",
-      "weight": 0.13739124952099313,
-      "score": 1849,
+      "module": "FVG",
+      "weight": 0.13984543911292127,
+      "score": 3694.21,
       "amountPct": 14
     }
   ],
