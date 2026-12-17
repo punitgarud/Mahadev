@@ -1,91 +1,5 @@
 [
   {
-    "cycleId": 82987,
-    "time": "2026-10-20T23:26:44.571Z",
-    "top4": [
-      {
-        "module": "CHoCH",
-        "pnl": 289.15,
-        "wins": 2,
-        "loss": 0,
-        "total": 2,
-        "grossProfit": 289.15,
-        "grossLoss": 0,
-        "maxDD": 0,
-        "winRate": 100,
-        "profitFactor": "289.15",
-        "score": 83607.72
-      },
-      {
-        "module": "SMC",
-        "pnl": 263.99,
-        "wins": 2,
-        "loss": 0,
-        "total": 2,
-        "grossProfit": 263.99,
-        "grossLoss": 0,
-        "maxDD": 0,
-        "winRate": 100,
-        "profitFactor": "263.99",
-        "score": 69690.72
-      },
-      {
-        "module": "FVG",
-        "pnl": 100.97,
-        "wins": 1,
-        "loss": 0,
-        "total": 2,
-        "grossProfit": 129.63,
-        "grossLoss": 28.66,
-        "maxDD": 0,
-        "winRate": 50,
-        "profitFactor": "4.52",
-        "score": 228.35
-      },
-      {
-        "module": "Premium-Discount",
-        "pnl": 70.83000000000001,
-        "wins": 1,
-        "loss": 0,
-        "total": 2,
-        "grossProfit": 87.26,
-        "grossLoss": 16.43,
-        "maxDD": 0,
-        "winRate": 50,
-        "profitFactor": "5.31",
-        "score": 188.09
-      }
-    ],
-    "allocations": [
-      {
-        "module": "CHoCH",
-        "weight": 0.36363636363636365,
-        "score": 83607.72,
-        "amountPct": 36
-      },
-      {
-        "module": "SMC",
-        "weight": 0.36363636363636365,
-        "score": 69690.72,
-        "amountPct": 36
-      },
-      {
-        "module": "FVG",
-        "weight": 0.13636363636363635,
-        "score": 228.35,
-        "amountPct": 14
-      },
-      {
-        "module": "Premium-Discount",
-        "weight": 0.13636363636363635,
-        "score": 188.09,
-        "amountPct": 14
-      }
-    ],
-    "isReal": true,
-    "total_pnl": 35368.36999999999
-  },
-  {
     "cycleId": 82988,
     "time": "2026-10-21T01:51:57.868Z",
     "top4": [
@@ -17198,5 +17112,91 @@
     ],
     "isReal": true,
     "total_pnl": 117928.71999999972
+  },
+  {
+    "cycleId": 83216,
+    "time": "2026-12-17T02:42:36.041Z",
+    "top4": [
+      {
+        "module": "SMC",
+        "pnl": 154.58,
+        "wins": 2,
+        "loss": 0,
+        "total": 2,
+        "grossProfit": 154.58,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "154.58",
+        "score": 23894.98
+      },
+      {
+        "module": "CHoCH",
+        "pnl": 151.49,
+        "wins": 2,
+        "loss": 0,
+        "total": 2,
+        "grossProfit": 151.49,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "151.49",
+        "score": 22949.22
+      },
+      {
+        "module": "BOS",
+        "pnl": 129.67,
+        "wins": 2,
+        "loss": 0,
+        "total": 2,
+        "grossProfit": 129.67,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "129.67",
+        "score": 16814.31
+      },
+      {
+        "module": "Orderflow",
+        "pnl": 126.78999999999999,
+        "wins": 2,
+        "loss": 0,
+        "total": 2,
+        "grossProfit": 126.78999999999999,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "126.79",
+        "score": 16075.7
+      }
+    ],
+    "allocations": [
+      {
+        "module": "SMC",
+        "weight": 0.2996829090048048,
+        "score": 23894.98,
+        "amountPct": 30
+      },
+      {
+        "module": "CHoCH",
+        "weight": 0.28782150095924947,
+        "score": 22949.22,
+        "amountPct": 29
+      },
+      {
+        "module": "BOS",
+        "weight": 0.21087949576474135,
+        "score": 16814.31,
+        "amountPct": 21
+      },
+      {
+        "module": "Orderflow",
+        "weight": 0.20161609427120428,
+        "score": 16075.7,
+        "amountPct": 20
+      }
+    ],
+    "isReal": true,
+    "total_pnl": 118086.09999999974
   }
 ]
