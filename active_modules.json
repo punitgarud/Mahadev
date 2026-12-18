@@ -1,91 +1,91 @@
 {
-  "cycleId": 83221,
-  "createdAt": "2026-12-18T02:36:25.701Z",
-  "validFrom": "2026-12-18T02:36:25.701Z",
-  "validTill": "2026-12-18T08:36:25.701Z",
+  "cycleId": 83222,
+  "createdAt": "2026-12-18T08:44:50.129Z",
+  "validFrom": "2026-12-18T08:44:50.129Z",
+  "validTill": "2026-12-18T14:44:50.129Z",
   "top4": [
     {
-      "module": "VWAP",
-      "pnl": 201.07,
-      "wins": 2,
-      "loss": 0,
-      "total": 2,
-      "grossProfit": 201.07,
-      "grossLoss": 0,
-      "maxDD": 0,
-      "winRate": 100,
-      "profitFactor": "201.07",
-      "score": 40429.14
-    },
-    {
       "module": "BOS",
-      "pnl": 146.28,
-      "wins": 2,
+      "pnl": 130.37,
+      "wins": 1,
       "loss": 0,
-      "total": 2,
-      "grossProfit": 146.28,
+      "total": 1,
+      "grossProfit": 130.37,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "146.28",
-      "score": 21397.84
+      "profitFactor": "130.37",
+      "score": 16996.34
     },
     {
-      "module": "Orderflow",
-      "pnl": 142.35999999999999,
-      "wins": 2,
+      "module": "FVG",
+      "pnl": 127.5,
+      "wins": 1,
       "loss": 0,
-      "total": 2,
-      "grossProfit": 142.35999999999999,
+      "total": 1,
+      "grossProfit": 127.5,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "142.36",
-      "score": 20266.37
+      "profitFactor": "127.50",
+      "score": 16256.25
+    },
+    {
+      "module": "Liquidity",
+      "pnl": 88.33,
+      "wins": 1,
+      "loss": 0,
+      "total": 1,
+      "grossProfit": 88.33,
+      "grossLoss": 0,
+      "maxDD": 0,
+      "winRate": 100,
+      "profitFactor": "88.33",
+      "score": 7802.19
     },
     {
       "module": "SMC",
-      "pnl": 84.28,
-      "wins": 2,
+      "pnl": 83.19,
+      "wins": 1,
       "loss": 0,
-      "total": 2,
-      "grossProfit": 84.28,
+      "total": 1,
+      "grossProfit": 83.19,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "84.28",
-      "score": 7103.12
+      "profitFactor": "83.19",
+      "score": 6920.58
     }
   ],
   "top4Names": [
-    "VWAP",
     "BOS",
-    "Orderflow",
+    "FVG",
+    "Liquidity",
     "SMC"
   ],
   "allocations": [
     {
-      "module": "VWAP",
-      "weight": 0.39327266160678076,
-      "score": 40429.14,
-      "amountPct": 39
-    },
-    {
       "module": "BOS",
-      "weight": 0.23586094520994041,
-      "score": 21397.84,
-      "amountPct": 24
+      "weight": 0.35224783758226036,
+      "score": 16996.34,
+      "amountPct": 35
     },
     {
-      "module": "Orderflow",
-      "weight": 0.2233891450807362,
-      "score": 20266.37,
-      "amountPct": 22
+      "module": "FVG",
+      "weight": 0.33690952932788,
+      "score": 16256.25,
+      "amountPct": 34
+    },
+    {
+      "module": "Liquidity",
+      "weight": 0.1616997868897619,
+      "score": 7802.19,
+      "amountPct": 16
     },
     {
       "module": "SMC",
-      "weight": 0.14747724810254276,
-      "score": 7103.12,
+      "weight": 0.14914284620009782,
+      "score": 6920.58,
       "amountPct": 15
     }
   ],
