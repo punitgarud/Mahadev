@@ -1,91 +1,91 @@
 {
-  "cycleId": 83232,
-  "createdAt": "2026-12-20T22:49:14.148Z",
-  "validFrom": "2026-12-20T22:49:14.148Z",
-  "validTill": "2026-12-21T04:49:14.148Z",
+  "cycleId": 83233,
+  "createdAt": "2026-12-21T01:37:13.010Z",
+  "validFrom": "2026-12-21T01:37:13.010Z",
+  "validTill": "2026-12-21T07:37:13.010Z",
   "top4": [
     {
-      "module": "Liquidity",
-      "pnl": 252.73,
-      "wins": 2,
-      "loss": 0,
-      "total": 2,
-      "grossProfit": 252.73,
-      "grossLoss": 0,
-      "maxDD": 0,
-      "winRate": 100,
-      "profitFactor": "252.73",
-      "score": 63872.45
-    },
-    {
-      "module": "FVG",
-      "pnl": 209.98,
-      "wins": 2,
-      "loss": 0,
-      "total": 2,
-      "grossProfit": 209.98,
-      "grossLoss": 0,
-      "maxDD": 0,
-      "winRate": 100,
-      "profitFactor": "209.98",
-      "score": 44091.6
-    },
-    {
       "module": "VWAP",
-      "pnl": 209.04000000000002,
-      "wins": 2,
+      "pnl": 349.79,
+      "wins": 3,
       "loss": 0,
-      "total": 2,
-      "grossProfit": 209.04000000000002,
+      "total": 3,
+      "grossProfit": 349.79,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "209.04",
-      "score": 43697.72
+      "profitFactor": "349.79",
+      "score": 122353.04
+    },
+    {
+      "module": "Liquidity",
+      "pnl": 289.95,
+      "wins": 3,
+      "loss": 0,
+      "total": 3,
+      "grossProfit": 289.95,
+      "grossLoss": 0,
+      "maxDD": 0,
+      "winRate": 100,
+      "profitFactor": "289.95",
+      "score": 84071
+    },
+    {
+      "module": "CHoCH",
+      "pnl": 125.27,
+      "wins": 3,
+      "loss": 0,
+      "total": 3,
+      "grossProfit": 125.27,
+      "grossLoss": 0,
+      "maxDD": 0,
+      "winRate": 100,
+      "profitFactor": "125.27",
+      "score": 15692.57
     },
     {
       "module": "Orderflow",
-      "pnl": 97.2,
-      "wins": 2,
+      "pnl": 119.24000000000001,
+      "wins": 3,
       "loss": 0,
-      "total": 2,
-      "grossProfit": 97.2,
+      "total": 3,
+      "grossProfit": 119.24000000000001,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "97.20",
-      "score": 9447.84
+      "profitFactor": "119.24",
+      "score": 14218.18
     }
   ],
   "top4Names": [
-    "Liquidity",
-    "FVG",
     "VWAP",
+    "Liquidity",
+    "CHoCH",
     "Orderflow"
   ],
   "allocations": [
     {
-      "module": "Liquidity",
-      "weight": 0.36326622135947734,
-      "score": 63872.45,
-      "amountPct": 36
-    },
-    {
-      "module": "FVG",
-      "weight": 0.25076521920943273,
-      "score": 44091.6,
-      "amountPct": 25
-    },
-    {
       "module": "VWAP",
-      "weight": 0.248525078127181,
-      "score": 43697.72,
-      "amountPct": 25
+      "weight": 0.37888532195138913,
+      "score": 122353.04,
+      "amountPct": 38
+    },
+    {
+      "module": "Liquidity",
+      "weight": 0.336950686585069,
+      "score": 84071,
+      "amountPct": 34
+    },
+    {
+      "module": "CHoCH",
+      "weight": 0.1420819957317709,
+      "score": 15692.57,
+      "amountPct": 14
     },
     {
       "module": "Orderflow",
-      "weight": 0.13744348130390893,
-      "score": 9447.84,
+      "weight": 0.1420819957317709,
+      "score": 14218.18,
       "amountPct": 14
     }
   ],
