@@ -1,91 +1,91 @@
 {
-  "cycleId": 83235,
-  "createdAt": "2026-12-21T17:25:57.182Z",
-  "validFrom": "2026-12-21T17:25:57.182Z",
-  "validTill": "2026-12-21T23:25:57.182Z",
+  "cycleId": 83236,
+  "createdAt": "2026-12-21T23:44:41.154Z",
+  "validFrom": "2026-12-21T23:44:41.154Z",
+  "validTill": "2026-12-22T05:44:41.154Z",
   "top4": [
     {
-      "module": "EQH-EQL",
-      "pnl": 150.01,
+      "module": "Orderflow",
+      "pnl": 131.04,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 150.01,
+      "grossProfit": 131.04,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "150.01",
-      "score": 22503
+      "profitFactor": "131.04",
+      "score": 17171.48
     },
     {
       "module": "FVG",
-      "pnl": 110.78,
+      "pnl": 126.62,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 110.78,
+      "grossProfit": 126.62,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "110.78",
-      "score": 12272.21
+      "profitFactor": "126.62",
+      "score": 16032.62
     },
     {
-      "module": "VWAP",
-      "pnl": 66.82,
+      "module": "Session",
+      "pnl": 102.87,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 66.82,
+      "grossProfit": 102.87,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "66.82",
-      "score": 4464.91
+      "profitFactor": "102.87",
+      "score": 10582.24
     },
     {
-      "module": "Premium-Discount",
-      "pnl": 65.13,
+      "module": "OrderBlock",
+      "pnl": 88.63,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 65.13,
+      "grossProfit": 88.63,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "65.13",
-      "score": 4241.92
+      "profitFactor": "88.63",
+      "score": 7855.28
     }
   ],
   "top4Names": [
-    "EQH-EQL",
+    "Orderflow",
     "FVG",
-    "VWAP",
-    "Premium-Discount"
+    "Session",
+    "OrderBlock"
   ],
   "allocations": [
     {
-      "module": "EQH-EQL",
-      "weight": 0.4072339831117276,
-      "score": 22503,
-      "amountPct": 41
+      "module": "Orderflow",
+      "weight": 0.33251241924633657,
+      "score": 17171.48,
+      "amountPct": 33
     },
     {
       "module": "FVG",
-      "weight": 0.2873405295544767,
-      "score": 12272.21,
-      "amountPct": 29
+      "weight": 0.3104592768391077,
+      "score": 16032.62,
+      "amountPct": 31
     },
     {
-      "module": "VWAP",
-      "weight": 0.15271274366689783,
-      "score": 4464.91,
-      "amountPct": 15
+      "module": "Session",
+      "weight": 0.20491688680564238,
+      "score": 10582.24,
+      "amountPct": 20
     },
     {
-      "module": "Premium-Discount",
-      "weight": 0.15271274366689783,
-      "score": 4241.92,
+      "module": "OrderBlock",
+      "weight": 0.1521114171089133,
+      "score": 7855.28,
       "amountPct": 15
     }
   ],
