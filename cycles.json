@@ -1,92 +1,6 @@
 [
   {
     "cycleId": 83007,
-    "time": "2026-10-25T21:46:45.807Z",
-    "top4": [
-      {
-        "module": "Orderflow",
-        "pnl": 304.98999999999995,
-        "wins": 3,
-        "loss": 0,
-        "total": 3,
-        "grossProfit": 304.98999999999995,
-        "grossLoss": 0,
-        "maxDD": 0,
-        "winRate": 100,
-        "profitFactor": "304.99",
-        "score": 93018.9
-      },
-      {
-        "module": "BOS",
-        "pnl": 269.25,
-        "wins": 3,
-        "loss": 0,
-        "total": 3,
-        "grossProfit": 269.25,
-        "grossLoss": 0,
-        "maxDD": 0,
-        "winRate": 100,
-        "profitFactor": "269.25",
-        "score": 72495.56
-      },
-      {
-        "module": "VWAP",
-        "pnl": 180.21,
-        "wins": 2,
-        "loss": 0,
-        "total": 3,
-        "grossProfit": 186.44,
-        "grossLoss": 6.23,
-        "maxDD": 0,
-        "winRate": 67,
-        "profitFactor": "29.93",
-        "score": 3595.33
-      },
-      {
-        "module": "OrderBlock",
-        "pnl": 151.92000000000002,
-        "wins": 2,
-        "loss": 0,
-        "total": 3,
-        "grossProfit": 164.37,
-        "grossLoss": 12.45,
-        "maxDD": 0,
-        "winRate": 67,
-        "profitFactor": "13.20",
-        "score": 1337.14
-      }
-    ],
-    "allocations": [
-      {
-        "module": "Orderflow",
-        "weight": 0.36363636363636365,
-        "score": 93018.9,
-        "amountPct": 36
-      },
-      {
-        "module": "BOS",
-        "weight": 0.36363636363636365,
-        "score": 72495.56,
-        "amountPct": 36
-      },
-      {
-        "module": "VWAP",
-        "weight": 0.13636363636363635,
-        "score": 3595.33,
-        "amountPct": 14
-      },
-      {
-        "module": "OrderBlock",
-        "weight": 0.13636363636363635,
-        "score": 1337.14,
-        "amountPct": 14
-      }
-    ],
-    "isReal": true,
-    "total_pnl": 48890.44000000004
-  },
-  {
-    "cycleId": 83007,
     "time": "2026-10-25T23:36:46.967Z",
     "top4": [
       {
@@ -17198,5 +17112,91 @@
     ],
     "isReal": true,
     "total_pnl": 128006.25999999957
+  },
+  {
+    "cycleId": 83243,
+    "time": "2026-12-23T22:11:22.392Z",
+    "top4": [
+      {
+        "module": "EQH-EQL",
+        "pnl": 254.18,
+        "wins": 2,
+        "loss": 0,
+        "total": 2,
+        "grossProfit": 254.18,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "254.18",
+        "score": 64607.47
+      },
+      {
+        "module": "VWAP",
+        "pnl": 196.36,
+        "wins": 2,
+        "loss": 0,
+        "total": 2,
+        "grossProfit": 196.36,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "196.36",
+        "score": 38557.25
+      },
+      {
+        "module": "Breaker",
+        "pnl": 181.37,
+        "wins": 2,
+        "loss": 0,
+        "total": 2,
+        "grossProfit": 181.37,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "181.37",
+        "score": 32895.08
+      },
+      {
+        "module": "OrderBlock",
+        "pnl": 173.13,
+        "wins": 2,
+        "loss": 0,
+        "total": 2,
+        "grossProfit": 173.13,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "173.13",
+        "score": 29974
+      }
+    ],
+    "allocations": [
+      {
+        "module": "EQH-EQL",
+        "weight": 0.38912239556042205,
+        "score": 64607.47,
+        "amountPct": 39
+      },
+      {
+        "module": "VWAP",
+        "weight": 0.2322253059316838,
+        "score": 38557.25,
+        "amountPct": 23
+      },
+      {
+        "module": "Breaker",
+        "weight": 0.19812279186527082,
+        "score": 32895.08,
+        "amountPct": 20
+      },
+      {
+        "module": "OrderBlock",
+        "weight": 0.18052950664262338,
+        "score": 29974,
+        "amountPct": 18
+      }
+    ],
+    "isReal": true,
+    "total_pnl": 128438.50999999959
   }
 ]
