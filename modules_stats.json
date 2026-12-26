@@ -1,140 +1,140 @@
 {
-  "updated": "2026-12-26T00:51:38.771Z",
-  "cycleId": 83252,
+  "updated": "2026-12-26T06:51:35.674Z",
+  "cycleId": 83253,
   "isRealCycle": true,
   "top4": [
     {
-      "module": "Premium-Discount",
-      "pnl": 260.42,
-      "wins": 2,
-      "loss": 0,
-      "total": 2,
-      "grossProfit": 260.42,
-      "grossLoss": 0,
-      "maxDD": 0,
-      "winRate": 100,
-      "profitFactor": "260.42",
-      "score": 67818.58
-    },
-    {
       "module": "VWAP",
-      "pnl": 251.98000000000002,
+      "pnl": 300.32,
       "wins": 2,
       "loss": 0,
       "total": 2,
-      "grossProfit": 251.98000000000002,
+      "grossProfit": 300.32,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "251.98",
-      "score": 63493.92
+      "profitFactor": "300.32",
+      "score": 90192.1
     },
     {
-      "module": "OrderBlock",
-      "pnl": 214.19,
+      "module": "FVG",
+      "pnl": 289.21000000000004,
       "wins": 2,
       "loss": 0,
       "total": 2,
-      "grossProfit": 214.19,
+      "grossProfit": 289.21000000000004,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "214.19",
-      "score": 45877.36
+      "profitFactor": "289.21",
+      "score": 83642.42
+    },
+    {
+      "module": "Liquidity",
+      "pnl": 253.40999999999997,
+      "wins": 2,
+      "loss": 0,
+      "total": 2,
+      "grossProfit": 253.40999999999997,
+      "grossLoss": 0,
+      "maxDD": 0,
+      "winRate": 100,
+      "profitFactor": "253.41",
+      "score": 64216.63
     },
     {
       "module": "Session",
-      "pnl": 208.89999999999998,
+      "pnl": 242.54,
       "wins": 2,
       "loss": 0,
       "total": 2,
-      "grossProfit": 208.89999999999998,
+      "grossProfit": 242.54,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "208.90",
-      "score": 43639.21
+      "profitFactor": "242.54",
+      "score": 58825.65
     }
   ],
   "allocations": [
     {
-      "module": "Premium-Discount",
-      "weight": 0.30710893271433876,
-      "score": 67818.58,
-      "amountPct": 31
-    },
-    {
       "module": "VWAP",
-      "weight": 0.2875251885994901,
-      "score": 63493.92,
-      "amountPct": 29
+      "weight": 0.3038031264147283,
+      "score": 90192.1,
+      "amountPct": 30
     },
     {
-      "module": "OrderBlock",
-      "weight": 0.2077505466105527,
-      "score": 45877.36,
-      "amountPct": 21
+      "module": "FVG",
+      "weight": 0.2817411801797918,
+      "score": 83642.42,
+      "amountPct": 28
+    },
+    {
+      "module": "Liquidity",
+      "weight": 0.2163073369155151,
+      "score": 64216.63,
+      "amountPct": 22
     },
     {
       "module": "Session",
-      "weight": 0.1976153320756185,
-      "score": 43639.21,
+      "weight": 0.19814835648996487,
+      "score": 58825.65,
       "amountPct": 20
     }
   ],
   "all": [
     {
-      "module": "OrderBlock",
-      "pnl": 459.38,
+      "module": "BOS",
+      "pnl": 416.78999999999996,
       "wins": 5,
       "loss": 0,
       "total": 5,
-      "grossProfit": 459.38,
+      "grossProfit": 416.78999999999996,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "459.38",
-      "score": 211029.98
+      "profitFactor": "416.79",
+      "score": 173713.9
     },
     {
       "module": "Session",
-      "pnl": 387.57,
+      "pnl": 401.70000000000005,
       "wins": 5,
       "loss": 0,
       "total": 5,
-      "grossProfit": 387.57,
+      "grossProfit": 401.70000000000005,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "387.57",
-      "score": 150210.5
+      "profitFactor": "401.70",
+      "score": 161362.89
     },
     {
       "module": "SMC",
-      "pnl": 369.76000000000005,
+      "pnl": 308.89000000000004,
       "wins": 5,
       "loss": 0,
       "total": 5,
-      "grossProfit": 369.76000000000005,
+      "grossProfit": 308.89000000000004,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "369.76",
-      "score": 136722.46
+      "profitFactor": "308.89",
+      "score": 95413.03
     },
     {
-      "module": "BOS",
-      "pnl": 319.06,
+      "module": "EQH-EQL",
+      "pnl": 308.65999999999997,
       "wins": 5,
       "loss": 0,
       "total": 5,
-      "grossProfit": 319.06,
+      "grossProfit": 308.65999999999997,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "319.06",
-      "score": 101799.28
+      "profitFactor": "308.66",
+      "score": 95271
     }
   ],
-  "total_pnl": 132663.75999999954
+  "total_pnl": 133635.76999999955
 }
