@@ -1,92 +1,92 @@
 {
-  "cycleId": 83255,
-  "createdAt": "2026-12-26T13:51:11.190Z",
-  "validFrom": "2026-12-26T13:51:11.190Z",
-  "validTill": "2026-12-26T19:51:11.190Z",
+  "cycleId": 83256,
+  "createdAt": "2026-12-26T18:29:58.268Z",
+  "validFrom": "2026-12-26T18:29:58.268Z",
+  "validTill": "2026-12-27T00:29:58.268Z",
   "top4": [
     {
-      "module": "VWAP",
-      "pnl": 155.74,
-      "wins": 1,
-      "loss": 0,
-      "total": 1,
-      "grossProfit": 155.74,
-      "grossLoss": 0,
-      "maxDD": 0,
-      "winRate": 100,
-      "profitFactor": "155.74",
-      "score": 24254.95
-    },
-    {
       "module": "Orderflow",
-      "pnl": 143.54,
-      "wins": 1,
+      "pnl": 281.13,
+      "wins": 2,
       "loss": 0,
-      "total": 1,
-      "grossProfit": 143.54,
+      "total": 2,
+      "grossProfit": 281.13,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "143.54",
-      "score": 20603.73
+      "profitFactor": "281.13",
+      "score": 79034.08
     },
     {
       "module": "Session",
-      "pnl": 110.02,
-      "wins": 1,
+      "pnl": 257.74,
+      "wins": 2,
       "loss": 0,
-      "total": 1,
-      "grossProfit": 110.02,
+      "total": 2,
+      "grossProfit": 257.74,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "110.02",
-      "score": 12104.4
+      "profitFactor": "257.74",
+      "score": 66429.91
     },
     {
-      "module": "Premium-Discount",
-      "pnl": 101.3,
-      "wins": 1,
+      "module": "VWAP",
+      "pnl": 253.09,
+      "wins": 2,
       "loss": 0,
-      "total": 1,
-      "grossProfit": 101.3,
+      "total": 2,
+      "grossProfit": 253.09,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "101.30",
-      "score": 10261.69
+      "profitFactor": "253.09",
+      "score": 64054.55
+    },
+    {
+      "module": "EQH-EQL",
+      "pnl": 164.52,
+      "wins": 2,
+      "loss": 0,
+      "total": 2,
+      "grossProfit": 164.52,
+      "grossLoss": 0,
+      "maxDD": 0,
+      "winRate": 100,
+      "profitFactor": "164.52",
+      "score": 27066.83
     }
   ],
   "top4Names": [
-    "VWAP",
     "Orderflow",
     "Session",
-    "Premium-Discount"
+    "VWAP",
+    "EQH-EQL"
   ],
   "allocations": [
     {
-      "module": "VWAP",
-      "weight": 0.3608037632557166,
-      "score": 24254.95,
-      "amountPct": 36
-    },
-    {
       "module": "Orderflow",
-      "weight": 0.306490152364969,
-      "score": 20603.73,
-      "amountPct": 31
+      "weight": 0.32257972681772845,
+      "score": 79034.08,
+      "amountPct": 32
     },
     {
       "module": "Session",
-      "weight": 0.18005863017456214,
-      "score": 12104.4,
-      "amountPct": 18
+      "weight": 0.2711354673873131,
+      "score": 66429.91,
+      "amountPct": 27
     },
     {
-      "module": "Premium-Discount",
-      "weight": 0.1526474542047522,
-      "score": 10261.69,
-      "amountPct": 15
+      "module": "VWAP",
+      "weight": 0.26144037155151967,
+      "score": 64054.55,
+      "amountPct": 26
+    },
+    {
+      "module": "EQH-EQL",
+      "weight": 0.1448444342434388,
+      "score": 27066.83,
+      "amountPct": 14
     }
   ],
   "fundsPercent": 25
