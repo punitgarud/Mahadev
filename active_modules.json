@@ -1,92 +1,92 @@
 {
   "cycleId": 83260,
-  "createdAt": "2026-12-27T19:19:43.034Z",
-  "validFrom": "2026-12-27T19:19:43.034Z",
-  "validTill": "2026-12-28T01:19:43.034Z",
+  "createdAt": "2026-12-27T22:59:44.063Z",
+  "validFrom": "2026-12-27T22:59:44.063Z",
+  "validTill": "2026-12-28T04:59:44.063Z",
   "top4": [
     {
       "module": "Premium-Discount",
-      "pnl": 265.39,
+      "pnl": 238.51,
       "wins": 2,
       "loss": 0,
       "total": 2,
-      "grossProfit": 265.39,
+      "grossProfit": 238.51,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "265.39",
-      "score": 70431.85
+      "profitFactor": "238.51",
+      "score": 56887.02
+    },
+    {
+      "module": "BOS",
+      "pnl": 175.93,
+      "wins": 2,
+      "loss": 0,
+      "total": 2,
+      "grossProfit": 175.93,
+      "grossLoss": 0,
+      "maxDD": 0,
+      "winRate": 100,
+      "profitFactor": "175.93",
+      "score": 30951.36
+    },
+    {
+      "module": "FVG",
+      "pnl": 171.76999999999998,
+      "wins": 2,
+      "loss": 0,
+      "total": 2,
+      "grossProfit": 171.76999999999998,
+      "grossLoss": 0,
+      "maxDD": 0,
+      "winRate": 100,
+      "profitFactor": "171.77",
+      "score": 29504.93
     },
     {
       "module": "Session",
-      "pnl": 152.79,
+      "pnl": 166.19,
       "wins": 2,
       "loss": 0,
       "total": 2,
-      "grossProfit": 152.79,
+      "grossProfit": 166.19,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "152.79",
-      "score": 23344.78
-    },
-    {
-      "module": "Liquidity",
-      "pnl": 131.45999999999998,
-      "wins": 2,
-      "loss": 0,
-      "total": 2,
-      "grossProfit": 131.45999999999998,
-      "grossLoss": 0,
-      "maxDD": 0,
-      "winRate": 100,
-      "profitFactor": "131.46",
-      "score": 17281.73
-    },
-    {
-      "module": "Breaker",
-      "pnl": 86.37,
-      "wins": 2,
-      "loss": 0,
-      "total": 2,
-      "grossProfit": 86.37,
-      "grossLoss": 0,
-      "maxDD": 0,
-      "winRate": 100,
-      "profitFactor": "86.37",
-      "score": 7459.78
+      "profitFactor": "166.19",
+      "score": 27619.12
     }
   ],
   "top4Names": [
     "Premium-Discount",
-    "Session",
-    "Liquidity",
-    "Breaker"
+    "BOS",
+    "FVG",
+    "Session"
   ],
   "allocations": [
     {
       "module": "Premium-Discount",
-      "weight": 0.44594469638344725,
-      "score": 70431.85,
-      "amountPct": 45
+      "weight": 0.39242595478014547,
+      "score": 56887.02,
+      "amountPct": 39
+    },
+    {
+      "module": "BOS",
+      "weight": 0.2135129771210375,
+      "score": 30951.36,
+      "amountPct": 21
+    },
+    {
+      "module": "FVG",
+      "weight": 0.20353501248564887,
+      "score": 29504.93,
+      "amountPct": 20
     },
     {
       "module": "Session",
-      "weight": 0.21959678132896723,
-      "score": 23344.78,
-      "amountPct": 22
-    },
-    {
-      "module": "Liquidity",
-      "weight": 0.1672292611437927,
-      "score": 17281.73,
-      "amountPct": 17
-    },
-    {
-      "module": "Breaker",
-      "weight": 0.1672292611437927,
-      "score": 7459.78,
-      "amountPct": 17
+      "weight": 0.19052605561316818,
+      "score": 27619.12,
+      "amountPct": 19
     }
   ],
   "fundsPercent": 25
