@@ -1,92 +1,92 @@
 {
-  "cycleId": 83256,
-  "createdAt": "2026-12-26T22:19:51.398Z",
-  "validFrom": "2026-12-26T22:19:51.398Z",
-  "validTill": "2026-12-27T04:19:51.398Z",
+  "cycleId": 83257,
+  "createdAt": "2026-12-27T01:42:49.210Z",
+  "validFrom": "2026-12-27T01:42:49.210Z",
+  "validTill": "2026-12-27T07:42:49.210Z",
   "top4": [
     {
       "module": "EQH-EQL",
-      "pnl": 263.51,
+      "pnl": 258.99,
       "wins": 2,
       "loss": 0,
       "total": 2,
-      "grossProfit": 263.51,
+      "grossProfit": 258.99,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "263.51",
-      "score": 69437.52
+      "profitFactor": "258.99",
+      "score": 67075.82
     },
     {
       "module": "Breaker",
-      "pnl": 206.8,
+      "pnl": 232.14999999999998,
       "wins": 2,
       "loss": 0,
       "total": 2,
-      "grossProfit": 206.8,
+      "grossProfit": 232.14999999999998,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "206.80",
-      "score": 42766.24
+      "profitFactor": "232.15",
+      "score": 53893.62
     },
     {
-      "module": "BOS",
-      "pnl": 196.38,
+      "module": "Premium-Discount",
+      "pnl": 217.67000000000002,
       "wins": 2,
       "loss": 0,
       "total": 2,
-      "grossProfit": 196.38,
+      "grossProfit": 217.67000000000002,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "196.38",
-      "score": 38565.1
+      "profitFactor": "217.67",
+      "score": 47380.23
     },
     {
-      "module": "SMC",
-      "pnl": 191.86,
+      "module": "VWAP",
+      "pnl": 144.16,
       "wins": 2,
       "loss": 0,
       "total": 2,
-      "grossProfit": 191.86,
+      "grossProfit": 144.16,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "191.86",
-      "score": 36810.26
+      "profitFactor": "144.16",
+      "score": 20782.11
     }
   ],
   "top4Names": [
     "EQH-EQL",
     "Breaker",
-    "BOS",
-    "SMC"
+    "Premium-Discount",
+    "VWAP"
   ],
   "allocations": [
     {
       "module": "EQH-EQL",
-      "weight": 0.37017723507818995,
-      "score": 69437.52,
-      "amountPct": 37
+      "weight": 0.3409720006467891,
+      "score": 67075.82,
+      "amountPct": 34
     },
     {
       "module": "Breaker",
-      "weight": 0.22799040746112895,
-      "score": 42766.24,
-      "amountPct": 23
+      "weight": 0.2739618454682747,
+      "score": 53893.62,
+      "amountPct": 27
     },
     {
-      "module": "BOS",
-      "weight": 0.20559377824141623,
-      "score": 38565.1,
-      "amountPct": 21
+      "module": "Premium-Discount",
+      "weight": 0.24085179747642324,
+      "score": 47380.23,
+      "amountPct": 24
     },
     {
-      "module": "SMC",
-      "weight": 0.19623857921926496,
-      "score": 36810.26,
-      "amountPct": 20
+      "module": "VWAP",
+      "weight": 0.1442143564085129,
+      "score": 20782.11,
+      "amountPct": 14
     }
   ],
   "fundsPercent": 25
