@@ -1,92 +1,92 @@
 {
-  "cycleId": 83266,
-  "createdAt": "2026-12-29T11:36:49.700Z",
-  "validFrom": "2026-12-29T11:36:49.700Z",
-  "validTill": "2026-12-29T17:36:49.700Z",
+  "cycleId": 83268,
+  "createdAt": "2026-12-29T19:06:36.846Z",
+  "validFrom": "2026-12-29T19:06:36.846Z",
+  "validTill": "2026-12-30T01:06:36.846Z",
   "top4": [
     {
-      "module": "CHoCH",
-      "pnl": 144.35,
+      "module": "FVG",
+      "pnl": 73.08,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 144.35,
+      "grossProfit": 73.08,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "144.35",
-      "score": 20836.92
+      "profitFactor": "73.08",
+      "score": 5340.69
     },
     {
-      "module": "VWAP",
-      "pnl": 144.34,
+      "module": "CHoCH",
+      "pnl": 35.2,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 144.34,
+      "grossProfit": 35.2,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "144.34",
-      "score": 20834.04
+      "profitFactor": "35.20",
+      "score": 1239.04
+    },
+    {
+      "module": "SMC",
+      "pnl": 25.51,
+      "wins": 1,
+      "loss": 0,
+      "total": 1,
+      "grossProfit": 25.51,
+      "grossLoss": 0,
+      "maxDD": 0,
+      "winRate": 100,
+      "profitFactor": "25.51",
+      "score": 650.76
     },
     {
       "module": "Breaker",
-      "pnl": 130.8,
+      "pnl": 18.88,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 130.8,
+      "grossProfit": 18.88,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "130.80",
-      "score": 17108.64
-    },
-    {
-      "module": "Liquidity",
-      "pnl": 124.51,
-      "wins": 1,
-      "loss": 0,
-      "total": 1,
-      "grossProfit": 124.51,
-      "grossLoss": 0,
-      "maxDD": 0,
-      "winRate": 100,
-      "profitFactor": "124.51",
-      "score": 15502.74
+      "profitFactor": "18.88",
+      "score": 356.45
     }
   ],
   "top4Names": [
+    "FVG",
     "CHoCH",
-    "VWAP",
-    "Breaker",
-    "Liquidity"
+    "SMC",
+    "Breaker"
   ],
   "allocations": [
     {
-      "module": "CHoCH",
-      "weight": 0.2805097416155711,
-      "score": 20836.92,
-      "amountPct": 28
+      "module": "FVG",
+      "weight": 0.46333179539589775,
+      "score": 5340.69,
+      "amountPct": 46
     },
     {
-      "module": "VWAP",
-      "weight": 0.28047097062370413,
-      "score": 20834.04,
-      "amountPct": 28
+      "module": "CHoCH",
+      "weight": 0.1891693580571789,
+      "score": 1239.04,
+      "amountPct": 19
+    },
+    {
+      "module": "SMC",
+      "weight": 0.17374942327346166,
+      "score": 650.76,
+      "amountPct": 17
     },
     {
       "module": "Breaker",
-      "weight": 0.23031907718577524,
-      "score": 17108.64,
-      "amountPct": 23
-    },
-    {
-      "module": "Liquidity",
-      "weight": 0.20870021057494959,
-      "score": 15502.74,
-      "amountPct": 21
+      "weight": 0.17374942327346166,
+      "score": 356.45,
+      "amountPct": 17
     }
   ],
   "fundsPercent": 25
