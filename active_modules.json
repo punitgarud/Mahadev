@@ -1,92 +1,92 @@
 {
-  "cycleId": 83268,
-  "createdAt": "2026-12-29T19:06:36.846Z",
-  "validFrom": "2026-12-29T19:06:36.846Z",
-  "validTill": "2026-12-30T01:06:36.846Z",
+  "cycleId": 83269,
+  "createdAt": "2026-12-30T00:30:33.715Z",
+  "validFrom": "2026-12-30T00:30:33.715Z",
+  "validTill": "2026-12-30T06:30:33.715Z",
   "top4": [
     {
       "module": "FVG",
-      "pnl": 73.08,
-      "wins": 1,
+      "pnl": 148.95999999999998,
+      "wins": 2,
       "loss": 0,
-      "total": 1,
-      "grossProfit": 73.08,
+      "total": 2,
+      "grossProfit": 148.95999999999998,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "73.08",
-      "score": 5340.69
-    },
-    {
-      "module": "CHoCH",
-      "pnl": 35.2,
-      "wins": 1,
-      "loss": 0,
-      "total": 1,
-      "grossProfit": 35.2,
-      "grossLoss": 0,
-      "maxDD": 0,
-      "winRate": 100,
-      "profitFactor": "35.20",
-      "score": 1239.04
-    },
-    {
-      "module": "SMC",
-      "pnl": 25.51,
-      "wins": 1,
-      "loss": 0,
-      "total": 1,
-      "grossProfit": 25.51,
-      "grossLoss": 0,
-      "maxDD": 0,
-      "winRate": 100,
-      "profitFactor": "25.51",
-      "score": 650.76
+      "profitFactor": "148.96",
+      "score": 22189.08
     },
     {
       "module": "Breaker",
-      "pnl": 18.88,
-      "wins": 1,
+      "pnl": 41.17,
+      "wins": 2,
       "loss": 0,
-      "total": 1,
-      "grossProfit": 18.88,
+      "total": 2,
+      "grossProfit": 41.17,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "18.88",
-      "score": 356.45
+      "profitFactor": "41.17",
+      "score": 1694.97
+    },
+    {
+      "module": "EQH-EQL",
+      "pnl": 78.67000000000002,
+      "wins": 1,
+      "loss": 0,
+      "total": 2,
+      "grossProfit": 133.58,
+      "grossLoss": 54.91,
+      "maxDD": 0,
+      "winRate": 50,
+      "profitFactor": "2.43",
+      "score": 95.69
+    },
+    {
+      "module": "Liquidity",
+      "pnl": 37.440000000000005,
+      "wins": 1,
+      "loss": 0,
+      "total": 2,
+      "grossProfit": 53.59,
+      "grossLoss": 16.15,
+      "maxDD": 0,
+      "winRate": 50,
+      "profitFactor": "3.32",
+      "score": 62.12
     }
   ],
   "top4Names": [
     "FVG",
-    "CHoCH",
-    "SMC",
-    "Breaker"
+    "Breaker",
+    "EQH-EQL",
+    "Liquidity"
   ],
   "allocations": [
     {
       "module": "FVG",
-      "weight": 0.46333179539589775,
-      "score": 5340.69,
-      "amountPct": 46
-    },
-    {
-      "module": "CHoCH",
-      "weight": 0.1891693580571789,
-      "score": 1239.04,
-      "amountPct": 19
-    },
-    {
-      "module": "SMC",
-      "weight": 0.17374942327346166,
-      "score": 650.76,
-      "amountPct": 17
+      "weight": 0.47058823529411764,
+      "score": 22189.08,
+      "amountPct": 47
     },
     {
       "module": "Breaker",
-      "weight": 0.17374942327346166,
-      "score": 356.45,
-      "amountPct": 17
+      "weight": 0.1764705882352941,
+      "score": 1694.97,
+      "amountPct": 18
+    },
+    {
+      "module": "EQH-EQL",
+      "weight": 0.1764705882352941,
+      "score": 95.69,
+      "amountPct": 18
+    },
+    {
+      "module": "Liquidity",
+      "weight": 0.1764705882352941,
+      "score": 62.12,
+      "amountPct": 18
     }
   ],
   "fundsPercent": 25
