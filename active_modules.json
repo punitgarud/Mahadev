@@ -1,92 +1,92 @@
 {
-  "cycleId": 83271,
-  "createdAt": "2026-12-30T15:02:22.022Z",
-  "validFrom": "2026-12-30T15:02:22.022Z",
-  "validTill": "2026-12-30T21:02:22.022Z",
+  "cycleId": 83272,
+  "createdAt": "2026-12-30T21:15:03.944Z",
+  "validFrom": "2026-12-30T21:15:03.944Z",
+  "validTill": "2026-12-31T03:15:03.944Z",
   "top4": [
     {
-      "module": "FVG",
-      "pnl": 149.99,
+      "module": "Premium-Discount",
+      "pnl": 152.35,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 149.99,
+      "grossProfit": 152.35,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "149.99",
-      "score": 22497
+      "profitFactor": "152.35",
+      "score": 23210.52
     },
     {
       "module": "Breaker",
-      "pnl": 127.23,
+      "pnl": 148.95,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 127.23,
+      "grossProfit": 148.95,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "127.23",
-      "score": 16187.47
+      "profitFactor": "148.95",
+      "score": 22186.1
     },
     {
-      "module": "EQH-EQL",
-      "pnl": 124.98,
+      "module": "Session",
+      "pnl": 143.67,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 124.98,
+      "grossProfit": 143.67,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "124.98",
-      "score": 15620
+      "profitFactor": "143.67",
+      "score": 20641.07
     },
     {
       "module": "Liquidity",
-      "pnl": 105.23,
+      "pnl": 124.07,
       "wins": 1,
       "loss": 0,
       "total": 1,
-      "grossProfit": 105.23,
+      "grossProfit": 124.07,
       "grossLoss": 0,
       "maxDD": 0,
       "winRate": 100,
-      "profitFactor": "105.23",
-      "score": 11073.35
+      "profitFactor": "124.07",
+      "score": 15393.36
     }
   ],
   "top4Names": [
-    "FVG",
+    "Premium-Discount",
     "Breaker",
-    "EQH-EQL",
+    "Session",
     "Liquidity"
   ],
   "allocations": [
     {
-      "module": "FVG",
-      "weight": 0.3441075275988095,
-      "score": 22497,
-      "amountPct": 34
+      "module": "Premium-Discount",
+      "weight": 0.28503279768589507,
+      "score": 23210.52,
+      "amountPct": 29
     },
     {
       "module": "Breaker",
-      "weight": 0.24759880338622486,
-      "score": 16187.47,
+      "weight": 0.2724525841187115,
+      "score": 22186.1,
+      "amountPct": 27
+    },
+    {
+      "module": "Session",
+      "weight": 0.25347910901308535,
+      "score": 20641.07,
       "amountPct": 25
     },
     {
-      "module": "EQH-EQL",
-      "weight": 0.23891894835282057,
-      "score": 15620,
-      "amountPct": 24
-    },
-    {
       "module": "Liquidity",
-      "weight": 0.16937472066214507,
-      "score": 11073.35,
-      "amountPct": 17
+      "weight": 0.18903550918230827,
+      "score": 15393.36,
+      "amountPct": 19
     }
   ],
   "fundsPercent": 25
