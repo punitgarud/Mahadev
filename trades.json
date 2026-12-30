@@ -37030,5 +37030,113 @@
     "pnl": -34.17,
     "win": true,
     "cycleId": 83269
+  },
+  {
+    "time": "2026-12-30T15:02:22.022Z",
+    "module": "SMC",
+    "strategy": "SMC",
+    "price": 49037.22,
+    "pnl": -49.05,
+    "win": true,
+    "cycleId": 83270
+  },
+  {
+    "time": "2026-12-30T15:02:22.022Z",
+    "module": "VWAP",
+    "strategy": "VWAP",
+    "price": 49037.22,
+    "pnl": -30.55,
+    "win": true,
+    "cycleId": 83270
+  },
+  {
+    "time": "2026-12-30T15:02:22.022Z",
+    "module": "Liquidity",
+    "strategy": "Liquidity",
+    "price": 49037.22,
+    "pnl": 105.23,
+    "win": true,
+    "cycleId": 83270
+  },
+  {
+    "time": "2026-12-30T15:02:22.022Z",
+    "module": "FVG",
+    "strategy": "FVG",
+    "price": 49037.22,
+    "pnl": 149.99,
+    "win": false,
+    "cycleId": 83270
+  },
+  {
+    "time": "2026-12-30T15:02:22.022Z",
+    "module": "Breaker",
+    "strategy": "Breaker",
+    "price": 49037.22,
+    "pnl": 127.23,
+    "win": true,
+    "cycleId": 83270
+  },
+  {
+    "time": "2026-12-30T15:02:22.022Z",
+    "module": "Orderflow",
+    "strategy": "Orderflow",
+    "price": 49037.22,
+    "pnl": -6.59,
+    "win": false,
+    "cycleId": 83270
+  },
+  {
+    "time": "2026-12-30T15:02:22.022Z",
+    "module": "OrderBlock",
+    "strategy": "OrderBlock",
+    "price": 49037.22,
+    "pnl": -81.75,
+    "win": true,
+    "cycleId": 83270
+  },
+  {
+    "time": "2026-12-30T15:02:22.022Z",
+    "module": "BOS",
+    "strategy": "BOS",
+    "price": 49037.22,
+    "pnl": 76.95,
+    "win": false,
+    "cycleId": 83270
+  },
+  {
+    "time": "2026-12-30T15:02:22.022Z",
+    "module": "CHoCH",
+    "strategy": "CHoCH",
+    "price": 49037.22,
+    "pnl": 90.44,
+    "win": false,
+    "cycleId": 83270
+  },
+  {
+    "time": "2026-12-30T15:02:22.022Z",
+    "module": "EQH-EQL",
+    "strategy": "EQH-EQL",
+    "price": 49037.22,
+    "pnl": 124.98,
+    "win": true,
+    "cycleId": 83270
+  },
+  {
+    "time": "2026-12-30T15:02:22.022Z",
+    "module": "Premium-Discount",
+    "strategy": "Premium-Discount",
+    "price": 49037.22,
+    "pnl": 26.08,
+    "win": false,
+    "cycleId": 83270
+  },
+  {
+    "time": "2026-12-30T15:02:22.022Z",
+    "module": "Session",
+    "strategy": "Session",
+    "price": 49037.22,
+    "pnl": -54.14,
+    "win": true,
+    "cycleId": 83270
   }
 ]
