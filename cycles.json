@@ -1,91 +1,5 @@
 [
   {
-    "cycleId": 83034,
-    "time": "2026-11-01T14:41:36.760Z",
-    "top4": [
-      {
-        "module": "SMC",
-        "pnl": 125.26,
-        "wins": 1,
-        "loss": 0,
-        "total": 1,
-        "grossProfit": 125.26,
-        "grossLoss": 0,
-        "maxDD": 0,
-        "winRate": 100,
-        "profitFactor": "125.26",
-        "score": 15690.07
-      },
-      {
-        "module": "CHoCH",
-        "pnl": 47.62,
-        "wins": 1,
-        "loss": 0,
-        "total": 1,
-        "grossProfit": 47.62,
-        "grossLoss": 0,
-        "maxDD": 0,
-        "winRate": 100,
-        "profitFactor": "47.62",
-        "score": 2267.66
-      },
-      {
-        "module": "VWAP",
-        "pnl": -35.54,
-        "wins": 0,
-        "loss": 0,
-        "total": 1,
-        "grossProfit": 0,
-        "grossLoss": 35.54,
-        "maxDD": 0,
-        "winRate": 0,
-        "profitFactor": "0.00",
-        "score": 0
-      },
-      {
-        "module": "Liquidity",
-        "pnl": -70.34,
-        "wins": 0,
-        "loss": 0,
-        "total": 1,
-        "grossProfit": 0,
-        "grossLoss": 70.34,
-        "maxDD": 0,
-        "winRate": 0,
-        "profitFactor": "0.00",
-        "score": 0
-      }
-    ],
-    "allocations": [
-      {
-        "module": "SMC",
-        "weight": 0.47058823529411764,
-        "score": 15690.07,
-        "amountPct": 47
-      },
-      {
-        "module": "CHoCH",
-        "weight": 0.1764705882352941,
-        "score": 2267.66,
-        "amountPct": 18
-      },
-      {
-        "module": "VWAP",
-        "weight": 0.1764705882352941,
-        "score": 0,
-        "amountPct": 18
-      },
-      {
-        "module": "Liquidity",
-        "weight": 0.1764705882352941,
-        "score": 0,
-        "amountPct": 18
-      }
-    ],
-    "isReal": true,
-    "total_pnl": 63070.740000000034
-  },
-  {
     "cycleId": 83035,
     "time": "2026-11-01T19:13:12.828Z",
     "top4": [
@@ -17198,5 +17112,91 @@
     ],
     "isReal": true,
     "total_pnl": 143246.0099999995
+  },
+  {
+    "cycleId": 83276,
+    "time": "2027-01-01T02:55:26.760Z",
+    "top4": [
+      {
+        "module": "VWAP",
+        "pnl": 270.33,
+        "wins": 2,
+        "loss": 0,
+        "total": 2,
+        "grossProfit": 270.33,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "270.33",
+        "score": 73078.31
+      },
+      {
+        "module": "FVG",
+        "pnl": 227.91000000000003,
+        "wins": 2,
+        "loss": 0,
+        "total": 2,
+        "grossProfit": 227.91000000000003,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "227.91",
+        "score": 51942.97
+      },
+      {
+        "module": "Session",
+        "pnl": 178.12,
+        "wins": 2,
+        "loss": 0,
+        "total": 2,
+        "grossProfit": 178.12,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "178.12",
+        "score": 31726.73
+      },
+      {
+        "module": "EQH-EQL",
+        "pnl": 35,
+        "wins": 2,
+        "loss": 0,
+        "total": 2,
+        "grossProfit": 35,
+        "grossLoss": 0,
+        "maxDD": 0,
+        "winRate": 100,
+        "profitFactor": "35.00",
+        "score": 1225
+      }
+    ],
+    "allocations": [
+      {
+        "module": "VWAP",
+        "weight": 0.37049196761214465,
+        "score": 73078.31,
+        "amountPct": 37
+      },
+      {
+        "module": "FVG",
+        "weight": 0.30455286569076895,
+        "score": 51942.97,
+        "amountPct": 30
+      },
+      {
+        "module": "Session",
+        "weight": 0.1860206788425323,
+        "score": 31726.73,
+        "amountPct": 19
+      },
+      {
+        "module": "EQH-EQL",
+        "weight": 0.13893448785455423,
+        "score": 1225,
+        "amountPct": 14
+      }
+    ],
+    "isReal": true,
+    "total_pnl": 143779.00999999954
   }
 ]
